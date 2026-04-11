@@ -1,8 +1,10 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:coffe_house_project/common/models/coffee_info.dart';
 import 'package:flutter/material.dart';
 
 class CoffeeCardWidget extends StatefulWidget {
-  final Function() onAdd;
+  final Function()? onAdd;
   final Function() onRemove;
   final CoffeeInfo coffee;
 
@@ -19,7 +21,7 @@ class CoffeeCardWidget extends StatefulWidget {
 class _CoffeeCardWidgetState extends State<CoffeeCardWidget> {
   bool _isFavorite = false;
   bool _isAdded = false;
-  int _addedAmount = 0;
+  int _addedAmount = 1;
 
   @override
   void initState() {
@@ -27,7 +29,10 @@ class _CoffeeCardWidgetState extends State<CoffeeCardWidget> {
   }
 
   void _onCardPlusTap() {
-    widget.onAdd();
+    if (widget.onAdd == null) {
+      return;
+    }
+    widget.onAdd!();
     setState(() {
       if (!_isAdded) {
         _isAdded = true;
@@ -37,6 +42,9 @@ class _CoffeeCardWidgetState extends State<CoffeeCardWidget> {
   }
 
   void _onCardPlusDoubleTap() {
+    if (widget.onAdd == null) {
+      return;
+    }
     if (_addedAmount == 0) {
       return;
     }

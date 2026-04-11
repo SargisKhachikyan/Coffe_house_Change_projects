@@ -50,7 +50,7 @@ class _BasketScreenState extends State<BasketScreen> {
                         final coffee = _basketCoffee[index];
                         return CoffeeCardWidget(
                           coffee: coffee,
-                          onAdd: () {},
+                          onAdd: null,
                           onRemove: () {},
                         );
                       },
