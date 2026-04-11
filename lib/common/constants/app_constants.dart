@@ -56,23 +56,6 @@ class AppConstants {
       isAddedToCart: false,
       id: 6,
     ),
-    CoffeeInfo(
-      name: "Hot Latte",
-      description: "A warm and comforting coffee",
-      image: "assets/images/hot_coffee1.png",
-      price: 900,
-      isFavorite: false,
-      isAddedToCart: false,
-      id: 7,
-    ),
-    CoffeeInfo(
-      name: "Espresso",
-      description: "A strong and bold coffee",
-      image: "assets/images/hot_coffee2.png",
-      price: 700,
-      isFavorite: false,
-      isAddedToCart: false,
-      id: 8,
-    ),
+
   ];
 }
